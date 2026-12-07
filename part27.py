@@ -19,7 +19,4 @@ def day_of_week(day):
         case _:
             return "Not a valid day"
 
-
-
 print(day_of_week(1))
-
